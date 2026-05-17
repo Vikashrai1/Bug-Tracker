@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+.navbar {
+    background: linear-gradient(to right, #1E90FF, #2ECC71);
+    padding: 15px 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links button {
+    padding: 10px 25px;
+    margin-left: 15px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background-color: #1E90FF;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.nav-links button:hover {
+    background-color: #1565C0;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#managerBtn, #logoutBtn {
+    background-color: #FF4D4D;
+}
+
+#managerBtn:hover, #logoutBtn:hover {
+    background-color: #CC0000;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 60px auto;
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1, h2 {
+    font-size: 32px;
+    color: #2D3748;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+p {
+    font-size: 18px;
+    color: #4A5568;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto 30px;
+}
+
+label {
+    margin-bottom: 5px;
+    color: #2D3748;
+    font-size: 16px;
+    text-align: left;
+}
+
+input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button {
+    padding: 12px;
+    background-color: #2ECC71;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: #27AE60;
+    transform: scale(1.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #E2E8F0;
+    text-align: left;
+}
+
+th {
+    background-color: #F8FAFC;
+    font-weight: 600;
+}
+
+.action-form {
+    display: flex;
+    gap: 10px;
+}
+
+select {
+    padding: 8px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.action-form button {
+    padding: 8px;
+    font-size: 14px;
+}
+
+.priority-low { color: #2ECC71; }
+.priority-medium { color: #FFA500; }
+.priority-high { color: #FF4D4D; }
+.priority-critical { color: #8B0000; }
+
+.status-open { color: #1E90FF; }
+.status-assigned { color: #FFA500; }
+.status-in-progress { color: #2ECC71; }
+.status-fixed { color: #008000; }
+.status-deployed { color: #4B0082; }
+.status-closed { color: #808080; }
+.status-reopened { color: #FF4D4D; }

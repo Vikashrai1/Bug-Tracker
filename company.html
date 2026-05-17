@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Tracker - Manage Company</title>
+    <link rel="stylesheet" href="css/company.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Bug Tracker</div>
+        <div class="nav-links">
+            <button id="homeBtn">Home</button>
+            <button id="managerBtn">Manager Dashboard</button>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+    <div class="container">
+        <h1 id="companyName">Manage Company</h1>
+        <p id="companyDescription"></p>
+        <h2>Add Developer</h2>
+        <form id="addDeveloperForm">
+            <label for="developerEmail">Developer Email</label>
+            <input type="email" id="developerEmail" required>
+            <button type="submit">Add Developer</button>
+        </form>
+        <h2>Company Bugs</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    <th>Reported By</th>
+                    <th>Assigned To</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="bugList"></tbody>
+        </table>
+    </div>
+    <script src="js/company.js"></script>
+</body>
+</html>

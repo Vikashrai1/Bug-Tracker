@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Tracker - Manager Dashboard</title>
+    <link rel="stylesheet" href="css/manager.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Bug Tracker</div>
+        <div class="nav-links">
+            <button id="homeBtn">Home</button>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+    <div class="container">
+        <h1>Manager Dashboard</h1>
+        <h2>Create Company</h2>
+        <form id="createCompanyForm">
+            <label for="companyName">Company Name</label>
+            <input type="text" id="companyName" required>
+            <label for="companyDescription">Description</label>
+            <textarea id="companyDescription"></textarea>
+            <button type="submit">Create Company</button>
+        </form>
+        <h2>Your Companies</h2>
+        <ul id="companyList"></ul>
+    </div>
+    <script src="js/manager.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Tracker - Developer Dashboard</title>
+    <link rel="stylesheet" href="css/developer.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Bug Tracker</div>
+        <div class="nav-links">
+            <button id="homeBtn">Home</button>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+    <div class="container">
+        <h1>Developer Dashboard</h1>
+        <h2>Report a Bug</h2>
+        <form id="bugReportForm">
+            <label for="bugTitle">Bug Title</label>
+            <input type="text" id="bugTitle" required>
+            <label for="bugDescription">Description</label>
+            <textarea id="bugDescription" required></textarea>
+            <label for="bugCode">Code (Optional)</label>
+            <textarea id="bugCode"></textarea>
+            <label for="bugPriority">Priority</label>
+            <select id="bugPriority" required>
+                <option value="" disabled selected>Select Priority</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+                <option value="Critical">Critical</option>
+            </select>
+            <label for="bugEnvironment">Environment</label>
+            <input type="text" id="bugEnvironment" required>
+            <label for="bugSteps">Steps to Reproduce</label>
+            <textarea id="bugSteps" required></textarea>
+            <label for="bugImage">Image (Optional)</label>
+            <input type="file" id="bugImage" accept="image/*">
+            <button type="submit">Report Bug</button>
+        </form>
+        <h2>Your Bugs</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="bugList"></tbody>
+        </table>
+    </div>
+    <script src="js/developer.js"></script>
+</body>
+</html>
