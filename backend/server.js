@@ -13,7 +13,7 @@ app.use(cors());
 app.use(express.json());
 app.use('/uploads', express.static('uploads'));
 
-mongoose.connect('mongodb+srv://himanshucse22:wdPnk7T1Bbg5pDPk@cluster0.wdnverb.mongodb.net/', {
+mongoose.connect('mongodb://localhost:27017/sharenow', {
     useNewUrlParser: true,
     useUnifiedTopology: true
 }).then(() => console.log('Connected to MongoDB'))
